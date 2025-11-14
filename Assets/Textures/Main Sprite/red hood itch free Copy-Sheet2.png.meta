@@ -1,0 +1,3421 @@
+fileFormatVersion: 2
+guid: 3ee034bb84076af4d92c7007779130bb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5388702727252674874
+    second: red hood itch free Copy-Sheet2_0
+  - first:
+      213: 8123520909315447040
+    second: red hood itch free Copy-Sheet2_1
+  - first:
+      213: 4069627333194249977
+    second: red hood itch free Copy-Sheet2_2
+  - first:
+      213: -5723030157751864923
+    second: red hood itch free Copy-Sheet2_3
+  - first:
+      213: -2061178999585314097
+    second: red hood itch free Copy-Sheet2_4
+  - first:
+      213: -3338036317290838127
+    second: red hood itch free Copy-Sheet2_5
+  - first:
+      213: 3891148414083659316
+    second: red hood itch free Copy-Sheet2_6
+  - first:
+      213: 2621899910030469100
+    second: red hood itch free Copy-Sheet2_7
+  - first:
+      213: 6726260414256425219
+    second: red hood itch free Copy-Sheet2_8
+  - first:
+      213: 2400257750712274563
+    second: red hood itch free Copy-Sheet2_9
+  - first:
+      213: 8589683848706831052
+    second: red hood itch free Copy-Sheet2_10
+  - first:
+      213: -6621825391285311663
+    second: red hood itch free Copy-Sheet2_11
+  - first:
+      213: -8090924663592368308
+    second: red hood itch free Copy-Sheet2_12
+  - first:
+      213: -1445327645778135013
+    second: red hood itch free Copy-Sheet2_13
+  - first:
+      213: -891813706210740096
+    second: red hood itch free Copy-Sheet2_14
+  - first:
+      213: -7447291941237881023
+    second: red hood itch free Copy-Sheet2_15
+  - first:
+      213: 4234176076102203142
+    second: red hood itch free Copy-Sheet2_16
+  - first:
+      213: 6028170779909765336
+    second: red hood itch free Copy-Sheet2_17
+  - first:
+      213: 1761497170767201209
+    second: red hood itch free Copy-Sheet2_18
+  - first:
+      213: -9176830821070219142
+    second: red hood itch free Copy-Sheet2_19
+  - first:
+      213: -5119633247699073610
+    second: red hood itch free Copy-Sheet2_20
+  - first:
+      213: 1152107553328168058
+    second: red hood itch free Copy-Sheet2_21
+  - first:
+      213: -2499259294013527300
+    second: red hood itch free Copy-Sheet2_22
+  - first:
+      213: 7521369046084428623
+    second: red hood itch free Copy-Sheet2_23
+  - first:
+      213: -288338805483796218
+    second: red hood itch free Copy-Sheet2_24
+  - first:
+      213: -5351874652423621651
+    second: red hood itch free Copy-Sheet2_25
+  - first:
+      213: 4825640719741777736
+    second: red hood itch free Copy-Sheet2_26
+  - first:
+      213: -8565511359221847086
+    second: red hood itch free Copy-Sheet2_27
+  - first:
+      213: 254177548905545213
+    second: red hood itch free Copy-Sheet2_28
+  - first:
+      213: 9199495197271642053
+    second: red hood itch free Copy-Sheet2_29
+  - first:
+      213: 2115022727264764133
+    second: red hood itch free Copy-Sheet2_30
+  - first:
+      213: -5601930966452389853
+    second: red hood itch free Copy-Sheet2_31
+  - first:
+      213: 6336609427718903597
+    second: red hood itch free Copy-Sheet2_32
+  - first:
+      213: -1935513263389114645
+    second: red hood itch free Copy-Sheet2_33
+  - first:
+      213: 5653407923460756385
+    second: red hood itch free Copy-Sheet2_34
+  - first:
+      213: 611607146619666967
+    second: red hood itch free Copy-Sheet2_35
+  - first:
+      213: 4929506964067797228
+    second: red hood itch free Copy-Sheet2_36
+  - first:
+      213: 551501599022509704
+    second: red hood itch free Copy-Sheet2_37
+  - first:
+      213: -2086450960957452983
+    second: red hood itch free Copy-Sheet2_38
+  - first:
+      213: -5998029161599903917
+    second: red hood itch free Copy-Sheet2_39
+  - first:
+      213: -6394169461066656829
+    second: red hood itch free Copy-Sheet2_40
+  - first:
+      213: -2379197718911479662
+    second: red hood itch free Copy-Sheet2_41
+  - first:
+      213: -4285634134129510087
+    second: red hood itch free Copy-Sheet2_42
+  - first:
+      213: -3964944582223303130
+    second: red hood itch free Copy-Sheet2_43
+  - first:
+      213: 5451659294662435110
+    second: red hood itch free Copy-Sheet2_44
+  - first:
+      213: -3024716734519946389
+    second: red hood itch free Copy-Sheet2_45
+  - first:
+      213: 3744370317944264581
+    second: red hood itch free Copy-Sheet2_46
+  - first:
+      213: -3042102414048617195
+    second: red hood itch free Copy-Sheet2_47
+  - first:
+      213: 416416369835496967
+    second: red hood itch free Copy-Sheet2_48
+  - first:
+      213: -2619234256067318511
+    second: red hood itch free Copy-Sheet2_49
+  - first:
+      213: 6883538247411617366
+    second: red hood itch free Copy-Sheet2_50
+  - first:
+      213: 5076398495846540923
+    second: red hood itch free Copy-Sheet2_51
+  - first:
+      213: -6665168004806970241
+    second: red hood itch free Copy-Sheet2_52
+  - first:
+      213: 4240452802049506395
+    second: red hood itch free Copy-Sheet2_53
+  - first:
+      213: 1708058313988221219
+    second: red hood itch free Copy-Sheet2_54
+  - first:
+      213: 7021724508066073477
+    second: red hood itch free Copy-Sheet2_55
+  - first:
+      213: 6650755074249324778
+    second: red hood itch free Copy-Sheet2_56
+  - first:
+      213: -6981488139333750145
+    second: red hood itch free Copy-Sheet2_57
+  - first:
+      213: -7050907168240339962
+    second: red hood itch free Copy-Sheet2_58
+  - first:
+      213: -6973514879178989066
+    second: red hood itch free Copy-Sheet2_59
+  - first:
+      213: -5779674169519064393
+    second: red hood itch free Copy-Sheet2_60
+  - first:
+      213: -7838486799774380574
+    second: red hood itch free Copy-Sheet2_61
+  - first:
+      213: 8794451220251023720
+    second: red hood itch free Copy-Sheet2_62
+  - first:
+      213: -7973310086616656781
+    second: red hood itch free Copy-Sheet2_63
+  - first:
+      213: 1659292679395974309
+    second: red hood itch free Copy-Sheet2_64
+  - first:
+      213: -4564138639667539066
+    second: red hood itch free Copy-Sheet2_65
+  - first:
+      213: 8444939424558216391
+    second: red hood itch free Copy-Sheet2_66
+  - first:
+      213: -6419873609661839530
+    second: red hood itch free Copy-Sheet2_67
+  - first:
+      213: -4083729424941353844
+    second: red hood itch free Copy-Sheet2_68
+  - first:
+      213: -7439554553936670851
+    second: red hood itch free Copy-Sheet2_69
+  - first:
+      213: -2131016201544159207
+    second: red hood itch free Copy-Sheet2_70
+  - first:
+      213: 9089086055686182238
+    second: red hood itch free Copy-Sheet2_71
+  - first:
+      213: -1445479753114146277
+    second: red hood itch free Copy-Sheet2_72
+  - first:
+      213: 2325740672734114712
+    second: red hood itch free Copy-Sheet2_73
+  - first:
+      213: 6527869320010782706
+    second: red hood itch free Copy-Sheet2_74
+  - first:
+      213: -4129658423259271866
+    second: red hood itch free Copy-Sheet2_75
+  - first:
+      213: 5442236322162441027
+    second: red hood itch free Copy-Sheet2_76
+  - first:
+      213: -2816020831537024407
+    second: red hood itch free Copy-Sheet2_77
+  - first:
+      213: -5728848827330690469
+    second: red hood itch free Copy-Sheet2_78
+  - first:
+      213: -8679134163248580917
+    second: red hood itch free Copy-Sheet2_79
+  - first:
+      213: 4793116632919454456
+    second: red hood itch free Copy-Sheet2_80
+  - first:
+      213: 8041975311393110690
+    second: red hood itch free Copy-Sheet2_81
+  - first:
+      213: 80580053385463146
+    second: red hood itch free Copy-Sheet2_82
+  - first:
+      213: -6214914619787650371
+    second: red hood itch free Copy-Sheet2_83
+  - first:
+      213: 6786586521093316876
+    second: red hood itch free Copy-Sheet2_84
+  - first:
+      213: -7629753759529564565
+    second: red hood itch free Copy-Sheet2_85
+  - first:
+      213: -9050330061068691829
+    second: red hood itch free Copy-Sheet2_86
+  - first:
+      213: -5841767953210424893
+    second: red hood itch free Copy-Sheet2_87
+  - first:
+      213: -3628120314236975171
+    second: red hood itch free Copy-Sheet2_88
+  - first:
+      213: 9020404015178414500
+    second: red hood itch free Copy-Sheet2_89
+  - first:
+      213: 3525197122651420729
+    second: red hood itch free Copy-Sheet2_90
+  - first:
+      213: 3851390039940800692
+    second: red hood itch free Copy-Sheet2_91
+  - first:
+      213: 8239774920732898576
+    second: red hood itch free Copy-Sheet2_92
+  - first:
+      213: 8061021371953868215
+    second: red hood itch free Copy-Sheet2_93
+  - first:
+      213: -3809966825415307945
+    second: red hood itch free Copy-Sheet2_94
+  - first:
+      213: 6405240743106466145
+    second: red hood itch free Copy-Sheet2_95
+  - first:
+      213: 5138707337335265995
+    second: red hood itch free Copy-Sheet2_96
+  - first:
+      213: 5656094462490258765
+    second: red hood itch free Copy-Sheet2_97
+  - first:
+      213: -6865106211398730356
+    second: red hood itch free Copy-Sheet2_98
+  - first:
+      213: 87502261572461687
+    second: red hood itch free Copy-Sheet2_99
+  - first:
+      213: -3586286655292874101
+    second: red hood itch free Copy-Sheet2_100
+  - first:
+      213: -8304950691568275103
+    second: red hood itch free Copy-Sheet2_101
+  - first:
+      213: 4892330334580461126
+    second: red hood itch free Copy-Sheet2_102
+  - first:
+      213: 5573679812861699606
+    second: red hood itch free Copy-Sheet2_103
+  - first:
+      213: 2411135655532003188
+    second: red hood itch free Copy-Sheet2_104
+  - first:
+      213: -8540906719267483237
+    second: red hood itch free Copy-Sheet2_105
+  - first:
+      213: -4443239326634691110
+    second: red hood itch free Copy-Sheet2_106
+  - first:
+      213: 5884947349162091979
+    second: red hood itch free Copy-Sheet2_107
+  - first:
+      213: 5330518117471780041
+    second: red hood itch free Copy-Sheet2_108
+  - first:
+      213: 5419049937432360523
+    second: red hood itch free Copy-Sheet2_109
+  - first:
+      213: 1380137379478340663
+    second: red hood itch free Copy-Sheet2_110
+  - first:
+      213: 8324164439978736716
+    second: red hood itch free Copy-Sheet2_111
+  - first:
+      213: 5029868859552476812
+    second: red hood itch free Copy-Sheet2_112
+  - first:
+      213: -7042478048924569444
+    second: red hood itch free Copy-Sheet2_113
+  - first:
+      213: 8282051296595936578
+    second: red hood itch free Copy-Sheet2_114
+  - first:
+      213: 1876345077362235950
+    second: red hood itch free Copy-Sheet2_115
+  - first:
+      213: 2053443017156638328
+    second: red hood itch free Copy-Sheet2_116
+  - first:
+      213: -5999491870973503438
+    second: red hood itch free Copy-Sheet2_117
+  - first:
+      213: 2138912380623155659
+    second: red hood itch free Copy-Sheet2_118
+  - first:
+      213: 4578088556940662952
+    second: red hood itch free Copy-Sheet2_119
+  - first:
+      213: -2626641205891406625
+    second: red hood itch free Copy-Sheet2_120
+  - first:
+      213: -737518523966547835
+    second: red hood itch free Copy-Sheet2_121
+  - first:
+      213: 4627451667632749505
+    second: red hood itch free Copy-Sheet2_122
+  - first:
+      213: -6227292250519640082
+    second: red hood itch free Copy-Sheet2_123
+  - first:
+      213: -1745946483505552218
+    second: red hood itch free Copy-Sheet2_124
+  - first:
+      213: -6275461671849506256
+    second: red hood itch free Copy-Sheet2_125
+  - first:
+      213: 4121527568486847591
+    second: red hood itch free Copy-Sheet2_126
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_0
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 2732
+        width: 38
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a390312749488ca40800000000000000
+      internalID: 5388702727252674874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 2732
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009943d0a3b8cb070800000000000000
+      internalID: 8123520909315447040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_2
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 2732
+        width: 28
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6734b6f783a7830800000000000000
+      internalID: 4069627333194249977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2732
+        width: 30
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a13a58b466b390b0800000000000000
+      internalID: -5723030157751864923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_4
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 2732
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcae837de983563e0800000000000000
+      internalID: -2061178999585314097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_5
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 2734
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197c684b7a9eca1d0800000000000000
+      internalID: -3338036317290838127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_6
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 2744
+        width: 38
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436f7cdcdd2200630800000000000000
+      internalID: 3891148414083659316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_7
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 2748
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7aef5a31cd26420800000000000000
+      internalID: 2621899910030469100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_8
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 2744
+        width: 44
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309a682a53a785d50800000000000000
+      internalID: 6726260414256425219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_9
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 2738
+        width: 42
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e459805bd6f4120800000000000000
+      internalID: 2400257750712274563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_10
+      rect:
+        serializedVersion: 2
+        x: 2330
+        y: 2732
+        width: 42
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2b41743ffa43770800000000000000
+      internalID: 8589683848706831052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_11
+      rect:
+        serializedVersion: 2
+        x: 2558
+        y: 2732
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157e6cbf3ec8a14a0800000000000000
+      internalID: -6621825391285311663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_12
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 2466
+        width: 40
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c474122d2e247bf80800000000000000
+      internalID: -8090924663592368308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_13
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 2466
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18b751f92a21fbe0800000000000000
+      internalID: -1445327645778135013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_14
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 2466
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088fb73c824af93f0800000000000000
+      internalID: -891813706210740096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_15
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 2466
+        width: 30
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14703e7df67e5a890800000000000000
+      internalID: -7447291941237881023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_16
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 2466
+        width: 34
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607778425b0d2ca30800000000000000
+      internalID: 4234176076102203142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_17
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 2470
+        width: 42
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d839edb26d58a350800000000000000
+      internalID: 6028170779909765336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_18
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 2478
+        width: 44
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b34f601858127810800000000000000
+      internalID: 1761497170767201209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_19
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 2482
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78d04a3df855a080800000000000000
+      internalID: -9176830821070219142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_20
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 2478
+        width: 48
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b50e9aafa863f8b0800000000000000
+      internalID: -5119633247699073610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_21
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 2472
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c7b2337bb1dff00800000000000000
+      internalID: 1152107553328168058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_22
+      rect:
+        serializedVersion: 2
+        x: 2334
+        y: 2468
+        width: 44
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfaeabae9e8d05dd0800000000000000
+      internalID: -2499259294013527300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_23
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2466
+        width: 40
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f432b782c45416860800000000000000
+      internalID: 7521369046084428623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_24
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 2204
+        width: 28
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6098d24526d9ffbf0800000000000000
+      internalID: -288338805483796218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_25
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 2200
+        width: 38
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de37fdbeb525ab5b0800000000000000
+      internalID: -5351874652423621651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_26
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 2200
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8477ed1daae18f240800000000000000
+      internalID: 4825640719741777736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_27
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 2200
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db22020dc0312980800000000000000
+      internalID: -8565511359221847086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_28
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 2200
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfdf4605225078300800000000000000
+      internalID: 254177548905545213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_29
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 2200
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfc942142c2baf70800000000000000
+      internalID: 9199495197271642053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_30
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 2200
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e08e7ee6f11a5d10800000000000000
+      internalID: 2115022727264764133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_31
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 2200
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32838506771f142b0800000000000000
+      internalID: -5601930966452389853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_32
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 2200
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d279393a3b820f750800000000000000
+      internalID: 6336609427718903597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_33
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 2200
+        width: 48
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee72a511fca325e0800000000000000
+      internalID: -1935513263389114645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_34
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 2200
+        width: 46
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3d148ad80f47e40800000000000000
+      internalID: 5653407923460756385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_35
+      rect:
+        serializedVersion: 2
+        x: 2558
+        y: 2200
+        width: 42
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7120b5c957ddc7800800000000000000
+      internalID: 611607146619666967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_36
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1934
+        width: 50
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce843175770296440800000000000000
+      internalID: 4929506964067797228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_37
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1934
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88eebc648c357a700800000000000000
+      internalID: 551501599022509704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_38
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1934
+        width: 50
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94dcbdec7ef6b03e0800000000000000
+      internalID: -2086450960957452983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_39
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1936
+        width: 48
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3575766a148b2cca0800000000000000
+      internalID: -5998029161599903917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_40
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 1938
+        width: 50
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3987fb0c85347a0800000000000000
+      internalID: -6394169461066656829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_41
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 1940
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2909cd9b7446bfed0800000000000000
+      internalID: -2379197718911479662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_42
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 1942
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939fbe5167e5684c0800000000000000
+      internalID: -4285634134129510087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_43
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 1942
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e687ed8efa9f8c0800000000000000
+      internalID: -3964944582223303130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_44
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 1942
+        width: 44
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621afce8e3f28ab40800000000000000
+      internalID: 5451659294662435110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_45
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 1942
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6352c4d72c0606d0800000000000000
+      internalID: -3024716734519946389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_46
+      rect:
+        serializedVersion: 2
+        x: 2336
+        y: 1938
+        width: 28
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587959437fca6f330800000000000000
+      internalID: 3744370317944264581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_47
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1938
+        width: 28
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d1640e8f748c5d0800000000000000
+      internalID: -3042102414048617195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_48
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1668
+        width: 86
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706d3ba6b7867c500800000000000000
+      internalID: 416416369835496967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_49
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1668
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11da297425c96abd0800000000000000
+      internalID: -2619234256067318511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_50
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1668
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ec8c2c09d378f50800000000000000
+      internalID: 6883538247411617366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_51
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1668
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76a24b398df27640800000000000000
+      internalID: 5076398495846540923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_52
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 1668
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f747e2163019083a0800000000000000
+      internalID: -6665168004806970241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_53
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 1668
+        width: 58
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c78f84b5d19da30800000000000000
+      internalID: 4240452802049506395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_54
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 1668
+        width: 58
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329abe4acfd34b710800000000000000
+      internalID: 1708058313988221219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_55
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1668
+        width: 56
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bcee5cc3d227160800000000000000
+      internalID: 7021724508066073477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_56
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 1668
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8f1c8b08a3c4c50800000000000000
+      internalID: 6650755074249324778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_57
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 1668
+        width: 34
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72b86bd685cc1f90800000000000000
+      internalID: -6981488139333750145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_58
+      rect:
+        serializedVersion: 2
+        x: 2334
+        y: 1668
+        width: 38
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60477cca945262e90800000000000000
+      internalID: -7050907168240339962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_59
+      rect:
+        serializedVersion: 2
+        x: 2550
+        y: 1668
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1a2a62a29193f90800000000000000
+      internalID: -6973514879178989066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_60
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1402
+        width: 36
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bab05007f87acfa0800000000000000
+      internalID: -5779674169519064393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_61
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1402
+        width: 34
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed0cd229c9183390800000000000000
+      internalID: -7838486799774380574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_62
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1402
+        width: 38
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86910913aca2c0a70800000000000000
+      internalID: 8794451220251023720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_63
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 1402
+        width: 50
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374dc2b78bc195190800000000000000
+      internalID: -7973310086616656781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_64
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 1402
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac9dcd86edf60710800000000000000
+      internalID: 1659292679395974309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_65
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1402
+        width: 88
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6835bfcc61ce8a0c0800000000000000
+      internalID: -4564138639667539066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_66
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 1402
+        width: 88
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4fb76d9a3723570800000000000000
+      internalID: 8444939424558216391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_67
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1402
+        width: 44
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657833947f608e6a0800000000000000
+      internalID: -6419873609661839530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_68
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 1402
+        width: 40
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c847f8b79bda357c0800000000000000
+      internalID: -4083729424941353844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_69
+      rect:
+        serializedVersion: 2
+        x: 2102
+        y: 1402
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f0775bc8461c890800000000000000
+      internalID: -7439554553936670851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_70
+      rect:
+        serializedVersion: 2
+        x: 2320
+        y: 1402
+        width: 40
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910bb582e0c1d62e0800000000000000
+      internalID: -2131016201544159207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_71
+      rect:
+        serializedVersion: 2
+        x: 2544
+        y: 1402
+        width: 82
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5591229c9be22e70800000000000000
+      internalID: 9089086055686182238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_72
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1136
+        width: 82
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1aac91b2df90fbe0800000000000000
+      internalID: -1445479753114146277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_73
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1136
+        width: 74
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893befdc1d0b64020800000000000000
+      internalID: 2325740672734114712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_74
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1136
+        width: 72
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7d9677f86a79a50800000000000000
+      internalID: 6527869320010782706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_75
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 1136
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d6eed3b8180b6c0800000000000000
+      internalID: -4129658423259271866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_76
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 1136
+        width: 38
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b783ec915b68b40800000000000000
+      internalID: 5442236322162441027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_77
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 1136
+        width: 36
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962b22049fb7be8d0800000000000000
+      internalID: -2816020831537024407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_78
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 1136
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b528a03285a0f70b0800000000000000
+      internalID: -5728848827330690469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_79
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1136
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc67c9966758d8780800000000000000
+      internalID: -8679134163248580917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_80
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 1136
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f23e20ce22948240800000000000000
+      internalID: 4793116632919454456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_81
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 1136
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa3c0000f5da9f60800000000000000
+      internalID: 8041975311393110690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_82
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 1136
+        width: 90
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65c502b1274e1100800000000000000
+      internalID: 80580053385463146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_83
+      rect:
+        serializedVersion: 2
+        x: 2546
+        y: 1136
+        width: 84
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbadc22d41030c9a0800000000000000
+      internalID: -6214914619787650371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_84
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 870
+        width: 86
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01a83beb7cce2e50800000000000000
+      internalID: 6786586521093316876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_85
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 870
+        width: 78
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b660a8f316bad1690800000000000000
+      internalID: -7629753759529564565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_86
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 870
+        width: 74
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8616f992c4c66280800000000000000
+      internalID: -9050330061068691829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_87
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 870
+        width: 66
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1c1a06ffeddeea0800000000000000
+      internalID: -5841767953210424893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_88
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 870
+        width: 60
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7c68bfbc356adc0800000000000000
+      internalID: -3628120314236975171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_89
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 870
+        width: 62
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9773fd8a9ee2d70800000000000000
+      internalID: 9020404015178414500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_90
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 870
+        width: 54
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938fdd21b140ce030800000000000000
+      internalID: 3525197122651420729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_91
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 870
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b02626f5d2e27530800000000000000
+      internalID: 3851390039940800692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_92
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 870
+        width: 62
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015f47b52af895270800000000000000
+      internalID: 8239774920732898576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_93
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 870
+        width: 94
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd642a8a308edf60800000000000000
+      internalID: 8061021371953868215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_94
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 870
+        width: 100
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d091dbb57402bc0800000000000000
+      internalID: -3809966825415307945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_95
+      rect:
+        serializedVersion: 2
+        x: 2518
+        y: 870
+        width: 110
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16158b9f48cf3e850800000000000000
+      internalID: 6405240743106466145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_96
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 604
+        width: 46
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcadf86e81b505740800000000000000
+      internalID: 5138707337335265995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_97
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 604
+        width: 54
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d29c442fb7e7e40800000000000000
+      internalID: 5656094462490258765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_98
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 604
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d304c064e3ab0a0800000000000000
+      internalID: -6865106211398730356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_99
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 604
+        width: 66
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774e112e7ded63100800000000000000
+      internalID: 87502261572461687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_100
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 604
+        width: 60
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b826b88b943fa3ec0800000000000000
+      internalID: -3586286655292874101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_101
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 604
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16130f7f853eebc80800000000000000
+      internalID: -8304950691568275103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_102
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 604
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e4984c48c05e340800000000000000
+      internalID: 4892330334580461126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_103
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 604
+        width: 62
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61623695240b95d40800000000000000
+      internalID: 5573679812861699606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_104
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 604
+        width: 108
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f734d9a13167120800000000000000
+      internalID: 2411135655532003188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_105
+      rect:
+        serializedVersion: 2
+        x: 2086
+        y: 604
+        width: 110
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91905a279a987980800000000000000
+      internalID: -8540906719267483237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_106
+      rect:
+        serializedVersion: 2
+        x: 2318
+        y: 604
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5b4ebaf517652c0800000000000000
+      internalID: -4443239326634691110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_107
+      rect:
+        serializedVersion: 2
+        x: 2550
+        y: 604
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5eeac2f688ba150800000000000000
+      internalID: 5884947349162091979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_108
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 338
+        width: 82
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc70bc4cfdc9f940800000000000000
+      internalID: 5330518117471780041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_109
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 338
+        width: 82
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4632cce435543b40800000000000000
+      internalID: 5419049937432360523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_110
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 338
+        width: 86
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7348b0562ab372310800000000000000
+      internalID: 1380137379478340663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_111
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 338
+        width: 86
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cfed0747f558370800000000000000
+      internalID: 8324164439978736716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_112
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 338
+        width: 136
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8eac60141fadc540800000000000000
+      internalID: 5029868859552476812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_113
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 338
+        width: 142
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c907d53f687144e90800000000000000
+      internalID: -7042478048924569444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_114
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 338
+        width: 90
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2450a2926c1cfe270800000000000000
+      internalID: 8282051296595936578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_115
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 338
+        width: 72
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a9a3418ed1a0a10800000000000000
+      internalID: 1876345077362235950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_116
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 338
+        width: 76
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876b0246b8b4f7c10800000000000000
+      internalID: 2053443017156638328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_117
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 338
+        width: 74
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238d7c51ee58dbca0800000000000000
+      internalID: -5999491870973503438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_118
+      rect:
+        serializedVersion: 2
+        x: 2284
+        y: 338
+        width: 70
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc17abc4a71fead10800000000000000
+      internalID: 2138912380623155659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_119
+      rect:
+        serializedVersion: 2
+        x: 2518
+        y: 338
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a89aba6943a88f30800000000000000
+      internalID: 4578088556940662952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_120
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 72
+        width: 34
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd460726dbb4c8bd0800000000000000
+      internalID: -2626641205891406625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_121
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 72
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58814bb5fcec3c5f0800000000000000
+      internalID: -737518523966547835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_122
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 72
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbf98046c2083040800000000000000
+      internalID: 4627451667632749505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_123
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 72
+        width: 42
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7eb3711b63499a0800000000000000
+      internalID: -6227292250519640082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_124
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 72
+        width: 42
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a42fc57ce625c7e0800000000000000
+      internalID: -1745946483505552218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_125
+      rect:
+        serializedVersion: 2
+        x: 2314
+        y: 72
+        width: 42
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ac4d7bbd419e8a0800000000000000
+      internalID: -6275461671849506256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: red hood itch free Copy-Sheet2_126
+      rect:
+        serializedVersion: 2
+        x: 2544
+        y: 72
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76453ab9c7b923930800000000000000
+      internalID: 4121527568486847591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4742e3c350c87784d96dd71cb37b67ca
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      red hood itch free Copy-Sheet2_0: 5388702727252674874
+      red hood itch free Copy-Sheet2_1: 8123520909315447040
+      red hood itch free Copy-Sheet2_10: 8589683848706831052
+      red hood itch free Copy-Sheet2_100: -3586286655292874101
+      red hood itch free Copy-Sheet2_101: -8304950691568275103
+      red hood itch free Copy-Sheet2_102: 4892330334580461126
+      red hood itch free Copy-Sheet2_103: 5573679812861699606
+      red hood itch free Copy-Sheet2_104: 2411135655532003188
+      red hood itch free Copy-Sheet2_105: -8540906719267483237
+      red hood itch free Copy-Sheet2_106: -4443239326634691110
+      red hood itch free Copy-Sheet2_107: 5884947349162091979
+      red hood itch free Copy-Sheet2_108: 5330518117471780041
+      red hood itch free Copy-Sheet2_109: 5419049937432360523
+      red hood itch free Copy-Sheet2_11: -6621825391285311663
+      red hood itch free Copy-Sheet2_110: 1380137379478340663
+      red hood itch free Copy-Sheet2_111: 8324164439978736716
+      red hood itch free Copy-Sheet2_112: 5029868859552476812
+      red hood itch free Copy-Sheet2_113: -7042478048924569444
+      red hood itch free Copy-Sheet2_114: 8282051296595936578
+      red hood itch free Copy-Sheet2_115: 1876345077362235950
+      red hood itch free Copy-Sheet2_116: 2053443017156638328
+      red hood itch free Copy-Sheet2_117: -5999491870973503438
+      red hood itch free Copy-Sheet2_118: 2138912380623155659
+      red hood itch free Copy-Sheet2_119: 4578088556940662952
+      red hood itch free Copy-Sheet2_12: -8090924663592368308
+      red hood itch free Copy-Sheet2_120: -2626641205891406625
+      red hood itch free Copy-Sheet2_121: -737518523966547835
+      red hood itch free Copy-Sheet2_122: 4627451667632749505
+      red hood itch free Copy-Sheet2_123: -6227292250519640082
+      red hood itch free Copy-Sheet2_124: -1745946483505552218
+      red hood itch free Copy-Sheet2_125: -6275461671849506256
+      red hood itch free Copy-Sheet2_126: 4121527568486847591
+      red hood itch free Copy-Sheet2_13: -1445327645778135013
+      red hood itch free Copy-Sheet2_14: -891813706210740096
+      red hood itch free Copy-Sheet2_15: -7447291941237881023
+      red hood itch free Copy-Sheet2_16: 4234176076102203142
+      red hood itch free Copy-Sheet2_17: 6028170779909765336
+      red hood itch free Copy-Sheet2_18: 1761497170767201209
+      red hood itch free Copy-Sheet2_19: -9176830821070219142
+      red hood itch free Copy-Sheet2_2: 4069627333194249977
+      red hood itch free Copy-Sheet2_20: -5119633247699073610
+      red hood itch free Copy-Sheet2_21: 1152107553328168058
+      red hood itch free Copy-Sheet2_22: -2499259294013527300
+      red hood itch free Copy-Sheet2_23: 7521369046084428623
+      red hood itch free Copy-Sheet2_24: -288338805483796218
+      red hood itch free Copy-Sheet2_25: -5351874652423621651
+      red hood itch free Copy-Sheet2_26: 4825640719741777736
+      red hood itch free Copy-Sheet2_27: -8565511359221847086
+      red hood itch free Copy-Sheet2_28: 254177548905545213
+      red hood itch free Copy-Sheet2_29: 9199495197271642053
+      red hood itch free Copy-Sheet2_3: -5723030157751864923
+      red hood itch free Copy-Sheet2_30: 2115022727264764133
+      red hood itch free Copy-Sheet2_31: -5601930966452389853
+      red hood itch free Copy-Sheet2_32: 6336609427718903597
+      red hood itch free Copy-Sheet2_33: -1935513263389114645
+      red hood itch free Copy-Sheet2_34: 5653407923460756385
+      red hood itch free Copy-Sheet2_35: 611607146619666967
+      red hood itch free Copy-Sheet2_36: 4929506964067797228
+      red hood itch free Copy-Sheet2_37: 551501599022509704
+      red hood itch free Copy-Sheet2_38: -2086450960957452983
+      red hood itch free Copy-Sheet2_39: -5998029161599903917
+      red hood itch free Copy-Sheet2_4: -2061178999585314097
+      red hood itch free Copy-Sheet2_40: -6394169461066656829
+      red hood itch free Copy-Sheet2_41: -2379197718911479662
+      red hood itch free Copy-Sheet2_42: -4285634134129510087
+      red hood itch free Copy-Sheet2_43: -3964944582223303130
+      red hood itch free Copy-Sheet2_44: 5451659294662435110
+      red hood itch free Copy-Sheet2_45: -3024716734519946389
+      red hood itch free Copy-Sheet2_46: 3744370317944264581
+      red hood itch free Copy-Sheet2_47: -3042102414048617195
+      red hood itch free Copy-Sheet2_48: 416416369835496967
+      red hood itch free Copy-Sheet2_49: -2619234256067318511
+      red hood itch free Copy-Sheet2_5: -3338036317290838127
+      red hood itch free Copy-Sheet2_50: 6883538247411617366
+      red hood itch free Copy-Sheet2_51: 5076398495846540923
+      red hood itch free Copy-Sheet2_52: -6665168004806970241
+      red hood itch free Copy-Sheet2_53: 4240452802049506395
+      red hood itch free Copy-Sheet2_54: 1708058313988221219
+      red hood itch free Copy-Sheet2_55: 7021724508066073477
+      red hood itch free Copy-Sheet2_56: 6650755074249324778
+      red hood itch free Copy-Sheet2_57: -6981488139333750145
+      red hood itch free Copy-Sheet2_58: -7050907168240339962
+      red hood itch free Copy-Sheet2_59: -6973514879178989066
+      red hood itch free Copy-Sheet2_6: 3891148414083659316
+      red hood itch free Copy-Sheet2_60: -5779674169519064393
+      red hood itch free Copy-Sheet2_61: -7838486799774380574
+      red hood itch free Copy-Sheet2_62: 8794451220251023720
+      red hood itch free Copy-Sheet2_63: -7973310086616656781
+      red hood itch free Copy-Sheet2_64: 1659292679395974309
+      red hood itch free Copy-Sheet2_65: -4564138639667539066
+      red hood itch free Copy-Sheet2_66: 8444939424558216391
+      red hood itch free Copy-Sheet2_67: -6419873609661839530
+      red hood itch free Copy-Sheet2_68: -4083729424941353844
+      red hood itch free Copy-Sheet2_69: -7439554553936670851
+      red hood itch free Copy-Sheet2_7: 2621899910030469100
+      red hood itch free Copy-Sheet2_70: -2131016201544159207
+      red hood itch free Copy-Sheet2_71: 9089086055686182238
+      red hood itch free Copy-Sheet2_72: -1445479753114146277
+      red hood itch free Copy-Sheet2_73: 2325740672734114712
+      red hood itch free Copy-Sheet2_74: 6527869320010782706
+      red hood itch free Copy-Sheet2_75: -4129658423259271866
+      red hood itch free Copy-Sheet2_76: 5442236322162441027
+      red hood itch free Copy-Sheet2_77: -2816020831537024407
+      red hood itch free Copy-Sheet2_78: -5728848827330690469
+      red hood itch free Copy-Sheet2_79: -8679134163248580917
+      red hood itch free Copy-Sheet2_8: 6726260414256425219
+      red hood itch free Copy-Sheet2_80: 4793116632919454456
+      red hood itch free Copy-Sheet2_81: 8041975311393110690
+      red hood itch free Copy-Sheet2_82: 80580053385463146
+      red hood itch free Copy-Sheet2_83: -6214914619787650371
+      red hood itch free Copy-Sheet2_84: 6786586521093316876
+      red hood itch free Copy-Sheet2_85: -7629753759529564565
+      red hood itch free Copy-Sheet2_86: -9050330061068691829
+      red hood itch free Copy-Sheet2_87: -5841767953210424893
+      red hood itch free Copy-Sheet2_88: -3628120314236975171
+      red hood itch free Copy-Sheet2_89: 9020404015178414500
+      red hood itch free Copy-Sheet2_9: 2400257750712274563
+      red hood itch free Copy-Sheet2_90: 3525197122651420729
+      red hood itch free Copy-Sheet2_91: 3851390039940800692
+      red hood itch free Copy-Sheet2_92: 8239774920732898576
+      red hood itch free Copy-Sheet2_93: 8061021371953868215
+      red hood itch free Copy-Sheet2_94: -3809966825415307945
+      red hood itch free Copy-Sheet2_95: 6405240743106466145
+      red hood itch free Copy-Sheet2_96: 5138707337335265995
+      red hood itch free Copy-Sheet2_97: 5656094462490258765
+      red hood itch free Copy-Sheet2_98: -6865106211398730356
+      red hood itch free Copy-Sheet2_99: 87502261572461687
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

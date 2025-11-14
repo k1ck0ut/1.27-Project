@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ground
+  - Coins
+  - ChestSpawn
+  - EnemySpawn
+  - TimeStationSpawn
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Enemy
+  - Water
+  - UI
+  - Ground
+  - Background
+  - Player
+  - Coins
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: 9
+    uniqueID: 2981513249
+    locked: 0
+  - name: 8
+    uniqueID: 1627146077
+    locked: 0
+  - name: 7
+    uniqueID: 1438501007
+    locked: 0
+  - name: 6
+    uniqueID: 3381908893
+    locked: 0
+  - name: 5
+    uniqueID: 2660404233
+    locked: 0
+  - name: 4
+    uniqueID: 1328318783
+    locked: 0
+  - name: 3
+    uniqueID: 635184677
+    locked: 0
+  - name: 2
+    uniqueID: 3563661049
+    locked: 0
+  - name: 1
+    uniqueID: 241479093
+    locked: 0
+  - name: BgStuff
+    uniqueID: 1665542205
+    locked: 0
+  - name: Enemy
+    uniqueID: 1076219401
+    locked: 0
+  - name: Player
+    uniqueID: 1073580475
+    locked: 0
+  - name: Grass
+    uniqueID: 3161283025
+    locked: 0
+  - name: Ground
+    uniqueID: 93915487
+    locked: 0
+  - name: UI
+    uniqueID: 1022431837
+    locked: 0
+  m_RenderingLayers:
+  - Default
